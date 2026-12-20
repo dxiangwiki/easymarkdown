@@ -1,8 +1,8 @@
-# 易码档 · EasyMark
+# easyMarkdown（易码档）
 
 一个单文件、可离线使用的 Markdown 编辑器。打开 `index.html` 即用，无需安装、无需构建。
 
-在线地址：https://dxiangwiki.github.io/easymark/
+在线地址：https://dxiangwiki.github.io/easymarkdown/
 
 ## 两种写作模式
 
